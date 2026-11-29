@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2026-11-29T07:41:17</Generated>
+        <Generated>2026-11-29T16:30:21</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -64,7 +64,7 @@
         <Stock ticker="TXN">
             <Price>$281.85</Price>
             <DaysChange>4.32%</DaysChange>
-            <warming_cooling>-8.5</warming_cooling>
+            <warming_cooling>-4.5</warming_cooling>
         </Stock>
         <Stock ticker="AMZN">
             <Price>$254.12</Price>
@@ -219,7 +219,7 @@
         <Stock ticker="F">
             <Price>$12.33</Price>
             <DaysChange>1.31%</DaysChange>
-            <warming_cooling>3.5</warming_cooling>
+            <warming_cooling>0.5</warming_cooling>
         </Stock>
         <Stock ticker="XOM">
             <Price>$160.18</Price>
@@ -309,7 +309,7 @@
         <Stock ticker="CVX">
             <Price>$212.45</Price>
             <DaysChange>0.71%</DaysChange>
-            <warming_cooling>8.5</warming_cooling>
+            <warming_cooling>4.5</warming_cooling>
         </Stock>
         <Stock ticker="GOOGL">
             <Price>$274.96</Price>
@@ -344,7 +344,7 @@
         <Stock ticker="VZ">
             <Price>$47.54</Price>
             <DaysChange>0.55%</DaysChange>
-            <warming_cooling>5.5</warming_cooling>
+            <warming_cooling>8.5</warming_cooling>
         </Stock>
         <Stock ticker="MRK">
             <Price>$141.32</Price>
@@ -414,7 +414,7 @@
         <Stock ticker="ZIM">
             <Price>$30.62</Price>
             <DaysChange>-0.84%</DaysChange>
-            <warming_cooling>8.5</warming_cooling>
+            <warming_cooling>4.5</warming_cooling>
         </Stock>
         <Stock ticker="GME">
             <Price>$26.34</Price>
