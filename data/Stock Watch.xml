@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2026-11-29T22:49:00</Generated>
+        <Generated>2026-11-30T03:46:20</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -78,7 +78,7 @@
         </Stock>
         <Stock ticker="TSM">
             <Price>$353.34</Price>
-            <DaysChange>3.21%</DaysChange>
+            <DaysChange>3.24%</DaysChange>
             <warming_cooling>-8.5</warming_cooling>
         </Stock>
         <Stock ticker="META">
@@ -88,18 +88,18 @@
         </Stock>
         <Stock ticker="ORCL">
             <Price>$107.13</Price>
-            <DaysChange>3.13%</DaysChange>
+            <DaysChange>3.09%</DaysChange>
             <warming_cooling>-8.5</warming_cooling>
+        </Stock>
+        <Stock ticker="SNAP">
+            <Price>$5.19</Price>
+            <DaysChange>3.08%</DaysChange>
+            <warming_cooling>1.5</warming_cooling>
         </Stock>
         <Stock ticker="CSCO">
             <Price>$97.04</Price>
             <DaysChange>3.01%</DaysChange>
             <warming_cooling>-3.5</warming_cooling>
-        </Stock>
-        <Stock ticker="SNAP">
-            <Price>$5.19</Price>
-            <DaysChange>2.98%</DaysChange>
-            <warming_cooling>1.5</warming_cooling>
         </Stock>
         <Stock ticker="SBLK">
             <Price>$27.95</Price>
@@ -158,12 +158,12 @@
         </Stock>
         <Stock ticker="CF">
             <Price>$119.50</Price>
-            <DaysChange>1.7%</DaysChange>
+            <DaysChange>1.73%</DaysChange>
             <warming_cooling>5.5</warming_cooling>
         </Stock>
         <Stock ticker="WFC">
             <Price>$82.28</Price>
-            <DaysChange>1.66%</DaysChange>
+            <DaysChange>1.67%</DaysChange>
             <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="VOO">
@@ -178,13 +178,18 @@
         </Stock>
         <Stock ticker="BA">
             <Price>$167.24</Price>
-            <DaysChange>1.65%</DaysChange>
+            <DaysChange>1.6%</DaysChange>
             <warming_cooling>-3.5</warming_cooling>
         </Stock>
         <Stock ticker="LHX">
             <Price>$266.09</Price>
-            <DaysChange>1.6%</DaysChange>
+            <DaysChange>1.57%</DaysChange>
             <warming_cooling>0.5</warming_cooling>
+        </Stock>
+        <Stock ticker="GS">
+            <Price>$812.87</Price>
+            <DaysChange>1.55%</DaysChange>
+            <warming_cooling>-8.5</warming_cooling>
         </Stock>
         <Stock ticker="NVAX">
             <Price>$7.93</Price>
@@ -196,11 +201,6 @@
             <DaysChange>1.49%</DaysChange>
             <warming_cooling>5.5</warming_cooling>
         </Stock>
-        <Stock ticker="GS">
-            <Price>$812.87</Price>
-            <DaysChange>1.48%</DaysChange>
-            <warming_cooling>-8.5</warming_cooling>
-        </Stock>
         <Stock ticker="GM">
             <Price>$85.20</Price>
             <DaysChange>1.44%</DaysChange>
@@ -211,15 +211,15 @@
             <DaysChange>1.42%</DaysChange>
             <warming_cooling>-0.5</warming_cooling>
         </Stock>
+        <Stock ticker="F">
+            <Price>$12.33</Price>
+            <DaysChange>1.4%</DaysChange>
+            <warming_cooling>0.5</warming_cooling>
+        </Stock>
         <Stock ticker="VDE">
             <Price>$170.87</Price>
             <DaysChange>1.33%</DaysChange>
             <warming_cooling>-0.5</warming_cooling>
-        </Stock>
-        <Stock ticker="F">
-            <Price>$12.33</Price>
-            <DaysChange>1.31%</DaysChange>
-            <warming_cooling>0.5</warming_cooling>
         </Stock>
         <Stock ticker="XOM">
             <Price>$160.18</Price>
@@ -241,19 +241,14 @@
             <DaysChange>1.14%</DaysChange>
             <warming_cooling>-0.5</warming_cooling>
         </Stock>
+        <Stock ticker="BAC">
+            <Price>$49.07</Price>
+            <DaysChange>1.13%</DaysChange>
+            <warming_cooling>-3.5</warming_cooling>
+        </Stock>
         <Stock ticker="LMT">
             <Price>$605.88</Price>
             <DaysChange>1.11%</DaysChange>
-            <warming_cooling>8.5</warming_cooling>
-        </Stock>
-        <Stock ticker="BAC">
-            <Price>$49.07</Price>
-            <DaysChange>1.09%</DaysChange>
-            <warming_cooling>-3.5</warming_cooling>
-        </Stock>
-        <Stock ticker="NOC">
-            <Price>$561.47</Price>
-            <DaysChange>1.02%</DaysChange>
             <warming_cooling>8.5</warming_cooling>
         </Stock>
         <Stock ticker="MA">
@@ -268,7 +263,12 @@
         </Stock>
         <Stock ticker="KWR">
             <Price>$158.79</Price>
-            <DaysChange>0.92%</DaysChange>
+            <DaysChange>0.98%</DaysChange>
+            <warming_cooling>8.5</warming_cooling>
+        </Stock>
+        <Stock ticker="NOC">
+            <Price>$561.47</Price>
+            <DaysChange>0.93%</DaysChange>
             <warming_cooling>8.5</warming_cooling>
         </Stock>
         <Stock ticker="WMT">
@@ -306,20 +306,15 @@
             <DaysChange>0.74%</DaysChange>
             <warming_cooling>8.5</warming_cooling>
         </Stock>
-        <Stock ticker="CVX">
-            <Price>$212.45</Price>
-            <DaysChange>0.71%</DaysChange>
-            <warming_cooling>4.5</warming_cooling>
-        </Stock>
         <Stock ticker="GOOGL">
             <Price>$274.96</Price>
             <DaysChange>0.68%</DaysChange>
             <warming_cooling>-8.5</warming_cooling>
         </Stock>
-        <Stock ticker="ORC">
-            <Price>$4.91</Price>
-            <DaysChange>0.61%</DaysChange>
-            <warming_cooling>-3.5</warming_cooling>
+        <Stock ticker="CVX">
+            <Price>$212.45</Price>
+            <DaysChange>0.67%</DaysChange>
+            <warming_cooling>4.5</warming_cooling>
         </Stock>
         <Stock ticker="MSFT">
             <Price>$492.85</Price>
@@ -343,7 +338,7 @@
         </Stock>
         <Stock ticker="VZ">
             <Price>$47.54</Price>
-            <DaysChange>0.55%</DaysChange>
+            <DaysChange>0.53%</DaysChange>
             <warming_cooling>8.5</warming_cooling>
         </Stock>
         <Stock ticker="MRK">
@@ -356,9 +351,14 @@
             <DaysChange>0.47%</DaysChange>
             <warming_cooling>5.5</warming_cooling>
         </Stock>
+        <Stock ticker="ORC">
+            <Price>$4.91</Price>
+            <DaysChange>0.41%</DaysChange>
+            <warming_cooling>-3.5</warming_cooling>
+        </Stock>
         <Stock ticker="OXY">
             <Price>$54.17</Price>
-            <DaysChange>0.41%</DaysChange>
+            <DaysChange>0.39%</DaysChange>
             <warming_cooling>-3.5</warming_cooling>
         </Stock>
         <Stock ticker="BDN">
@@ -373,7 +373,7 @@
         </Stock>
         <Stock ticker="HD">
             <Price>$362.15</Price>
-            <DaysChange>0.25%</DaysChange>
+            <DaysChange>0.22%</DaysChange>
             <warming_cooling>8.5</warming_cooling>
         </Stock>
         <Stock ticker="PFE">
@@ -386,14 +386,14 @@
             <DaysChange>0.19%</DaysChange>
             <warming_cooling>8.5</warming_cooling>
         </Stock>
-        <Stock ticker="KO">
-            <Price>$97.40</Price>
-            <DaysChange>-0.19%</DaysChange>
-            <warming_cooling>8.5</warming_cooling>
-        </Stock>
         <Stock ticker="PG">
             <Price>$172.86</Price>
             <DaysChange>-0.21%</DaysChange>
+            <warming_cooling>8.5</warming_cooling>
+        </Stock>
+        <Stock ticker="KO">
+            <Price>$97.40</Price>
+            <DaysChange>-0.24%</DaysChange>
             <warming_cooling>8.5</warming_cooling>
         </Stock>
         <Stock ticker="MCD">
@@ -403,22 +403,22 @@
         </Stock>
         <Stock ticker="TM">
             <Price>$215.01</Price>
-            <DaysChange>-0.36%</DaysChange>
+            <DaysChange>-0.34%</DaysChange>
             <warming_cooling>3.5</warming_cooling>
         </Stock>
         <Stock ticker="ARR">
             <Price>$11.87</Price>
-            <DaysChange>-0.59%</DaysChange>
+            <DaysChange>-0.42%</DaysChange>
             <warming_cooling>-3.5</warming_cooling>
-        </Stock>
-        <Stock ticker="ZIM">
-            <Price>$30.62</Price>
-            <DaysChange>-0.84%</DaysChange>
-            <warming_cooling>4.5</warming_cooling>
         </Stock>
         <Stock ticker="GME">
             <Price>$26.34</Price>
-            <DaysChange>-2.34%</DaysChange>
+            <DaysChange>-2.28%</DaysChange>
+            <warming_cooling>-0.5</warming_cooling>
+        </Stock>
+        <Stock ticker="ZIM">
+            <Price>$28.61</Price>
+            <DaysChange>-7.31%</DaysChange>
             <warming_cooling>-0.5</warming_cooling>
         </Stock>
     </MarketData>
