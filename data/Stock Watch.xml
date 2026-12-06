@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2026-12-06T07:14:36</Generated>
+        <Generated>2026-12-06T16:23:52</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -84,7 +84,7 @@
         <Stock ticker="MRK">
             <Price>$144.56</Price>
             <DaysChange>1.25%</DaysChange>
-            <warming_cooling>4.5</warming_cooling>
+            <warming_cooling>8.5</warming_cooling>
         </Stock>
         <Stock ticker="KO">
             <Price>$95.72</Price>
@@ -104,7 +104,7 @@
         <Stock ticker="ORC">
             <Price>$4.87</Price>
             <DaysChange>0.72%</DaysChange>
-            <warming_cooling>1.5</warming_cooling>
+            <warming_cooling>5.5</warming_cooling>
         </Stock>
         <Stock ticker="LHX">
             <Price>$270.15</Price>
@@ -119,7 +119,7 @@
         <Stock ticker="XOM">
             <Price>$162.30</Price>
             <DaysChange>0.57%</DaysChange>
-            <warming_cooling>-3.5</warming_cooling>
+            <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="WMT">
             <Price>$126.76</Price>
@@ -199,7 +199,7 @@
         <Stock ticker="CF">
             <Price>$120.31</Price>
             <DaysChange>0.07%</DaysChange>
-            <warming_cooling>1.5</warming_cooling>
+            <warming_cooling>5.5</warming_cooling>
         </Stock>
         <Stock ticker="VDE">
             <Price>$174.36</Price>
@@ -294,7 +294,7 @@
         <Stock ticker="AMZN">
             <Price>$254.52</Price>
             <DaysChange>-1.65%</DaysChange>
-            <warming_cooling>-4.5</warming_cooling>
+            <warming_cooling>-8.5</warming_cooling>
         </Stock>
         <Stock ticker="AFRM">
             <Price>$62.90</Price>
@@ -344,7 +344,7 @@
         <Stock ticker="TSLA">
             <Price>$410.65</Price>
             <DaysChange>-3.32%</DaysChange>
-            <warming_cooling>3.5</warming_cooling>
+            <warming_cooling>0.5</warming_cooling>
         </Stock>
         <Stock ticker="MSFT">
             <Price>$450.00</Price>
