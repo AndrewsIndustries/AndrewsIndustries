@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2026-12-06T22:15:24</Generated>
+        <Generated>2026-12-07T03:00:13</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -63,7 +63,7 @@
         </Stock>
         <Stock ticker="JNJ">
             <Price>$268.29</Price>
-            <DaysChange>1.48%</DaysChange>
+            <DaysChange>1.5%</DaysChange>
             <warming_cooling>-1.5</warming_cooling>
         </Stock>
         <Stock ticker="LMT">
@@ -73,7 +73,7 @@
         </Stock>
         <Stock ticker="ARR">
             <Price>$11.73</Price>
-            <DaysChange>1.38%</DaysChange>
+            <DaysChange>1.3%</DaysChange>
             <warming_cooling>1.5</warming_cooling>
         </Stock>
         <Stock ticker="MCD">
@@ -128,7 +128,7 @@
         </Stock>
         <Stock ticker="HD">
             <Price>$356.79</Price>
-            <DaysChange>0.54%</DaysChange>
+            <DaysChange>0.56%</DaysChange>
             <warming_cooling>8.5</warming_cooling>
         </Stock>
         <Stock ticker="HWKN">
@@ -323,7 +323,7 @@
         </Stock>
         <Stock ticker="BA">
             <Price>$169.49</Price>
-            <DaysChange>-2.35%</DaysChange>
+            <DaysChange>-2.29%</DaysChange>
             <warming_cooling>-3.5</warming_cooling>
         </Stock>
         <Stock ticker="KWR">
@@ -333,7 +333,7 @@
         </Stock>
         <Stock ticker="GS">
             <Price>$819.50</Price>
-            <DaysChange>-2.74%</DaysChange>
+            <DaysChange>-2.8%</DaysChange>
             <warming_cooling>-8.5</warming_cooling>
         </Stock>
         <Stock ticker="ANTW">
@@ -403,7 +403,7 @@
         </Stock>
         <Stock ticker="AMD">
             <Price>$451.14</Price>
-            <DaysChange>-8.02%</DaysChange>
+            <DaysChange>-8.01%</DaysChange>
             <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="RIOT">
