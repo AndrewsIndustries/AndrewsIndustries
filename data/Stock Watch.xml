@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2026-12-07T03:00:13</Generated>
+        <Generated>2026-12-07T13:04:18</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -50,11 +50,6 @@
             <Price>$28.86</Price>
             <DaysChange>1.94%</DaysChange>
             <warming_cooling>2.0</warming_cooling>
-        </Stock>
-        <Stock ticker="BRKA">
-            <Price>$805,500.00</Price>
-            <DaysChange>1.77%</DaysChange>
-            <warming_cooling>3.5</warming_cooling>
         </Stock>
         <Stock ticker="ZIM">
             <Price>$31.27</Price>
@@ -124,7 +119,7 @@
         <Stock ticker="WMT">
             <Price>$126.76</Price>
             <DaysChange>0.57%</DaysChange>
-            <warming_cooling>-4.5</warming_cooling>
+            <warming_cooling>-1.5</warming_cooling>
         </Stock>
         <Stock ticker="HD">
             <Price>$356.79</Price>
@@ -209,7 +204,7 @@
         <Stock ticker="TWO">
             <Price>$0.26</Price>
             <DaysChange>0.0%</DaysChange>
-            <warming_cooling>-8.5</warming_cooling>
+            <warming_cooling>-7.0</warming_cooling>
         </Stock>
         <Stock ticker="CVX">
             <Price>$212.31</Price>
@@ -220,6 +215,11 @@
             <Price>$97.39</Price>
             <DaysChange>-0.17%</DaysChange>
             <warming_cooling>1.5</warming_cooling>
+        </Stock>
+        <Stock ticker="BRKA">
+            <Price>$804,000.00</Price>
+            <DaysChange>-0.19%</DaysChange>
+            <warming_cooling>3.5</warming_cooling>
         </Stock>
         <Stock ticker="AAPL">
             <Price>$345.87</Price>
