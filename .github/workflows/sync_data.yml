@@ -2,7 +2,7 @@ name: Automated Data Sync
 
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: '*/15 * * * *'
   workflow_dispatch:       # Allows manual triggering from the GitHub Actions tab
 
 permissions:
