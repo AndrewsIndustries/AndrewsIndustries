@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2026-12-12T00:15:34</Generated>
+        <Generated>2026-12-12T00:35:44</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -118,7 +118,7 @@
         </Stock>
         <Stock ticker="BA">
             <Price>$159.87</Price>
-            <DaysChange>1.17%</DaysChange>
+            <DaysChange>1.16%</DaysChange>
             <warming_cooling>-3.5</warming_cooling>
         </Stock>
         <Stock ticker="AMZN">
@@ -141,6 +141,11 @@
             <DaysChange>0.64%</DaysChange>
             <warming_cooling>3.5</warming_cooling>
         </Stock>
+        <Stock ticker="ANTW">
+            <Price>$20.64</Price>
+            <DaysChange>0.63%</DaysChange>
+            <warming_cooling>-2.0</warming_cooling>
+        </Stock>
         <Stock ticker="KWR">
             <Price>$142.20</Price>
             <DaysChange>0.54%</DaysChange>
@@ -148,7 +153,7 @@
         </Stock>
         <Stock ticker="JNJ">
             <Price>$258.48</Price>
-            <DaysChange>0.5%</DaysChange>
+            <DaysChange>0.51%</DaysChange>
             <warming_cooling>-5.5</warming_cooling>
         </Stock>
         <Stock ticker="ORCL">
@@ -181,11 +186,6 @@
             <DaysChange>0.31%</DaysChange>
             <warming_cooling>-3.5</warming_cooling>
         </Stock>
-        <Stock ticker="ANTW">
-            <Price>$20.64</Price>
-            <DaysChange>0.29%</DaysChange>
-            <warming_cooling>-2.0</warming_cooling>
-        </Stock>
         <Stock ticker="VOO">
             <Price>$648.43</Price>
             <DaysChange>0.26%</DaysChange>
@@ -193,7 +193,7 @@
         </Stock>
         <Stock ticker="HD">
             <Price>$346.02</Price>
-            <DaysChange>0.25%</DaysChange>
+            <DaysChange>0.2%</DaysChange>
             <warming_cooling>3.5</warming_cooling>
         </Stock>
         <Stock ticker="MCD">
@@ -213,7 +213,7 @@
         </Stock>
         <Stock ticker="BAC">
             <Price>$45.33</Price>
-            <DaysChange>0.07%</DaysChange>
+            <DaysChange>0.02%</DaysChange>
             <warming_cooling>-8.5</warming_cooling>
         </Stock>
         <Stock ticker="TWO">
@@ -253,17 +253,17 @@
         </Stock>
         <Stock ticker="V">
             <Price>$429.40</Price>
-            <DaysChange>-0.22%</DaysChange>
+            <DaysChange>-0.26%</DaysChange>
             <warming_cooling>3.5</warming_cooling>
         </Stock>
         <Stock ticker="MA">
             <Price>$661.33</Price>
-            <DaysChange>-0.28%</DaysChange>
+            <DaysChange>-0.3%</DaysChange>
             <warming_cooling>3.5</warming_cooling>
         </Stock>
         <Stock ticker="BLK">
             <Price>$1,087.12</Price>
-            <DaysChange>-0.35%</DaysChange>
+            <DaysChange>-0.36%</DaysChange>
             <warming_cooling>-5.5</warming_cooling>
         </Stock>
         <Stock ticker="MSFT">
@@ -303,7 +303,7 @@
         </Stock>
         <Stock ticker="PFE">
             <Price>$27.82</Price>
-            <DaysChange>-0.82%</DaysChange>
+            <DaysChange>-0.86%</DaysChange>
             <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="WAR">
@@ -323,7 +323,7 @@
         </Stock>
         <Stock ticker="KO">
             <Price>$94.18</Price>
-            <DaysChange>-1.05%</DaysChange>
+            <DaysChange>-1.03%</DaysChange>
             <warming_cooling>-5.5</warming_cooling>
         </Stock>
         <Stock ticker="GOOGL">
@@ -358,7 +358,7 @@
         </Stock>
         <Stock ticker="ZIM">
             <Price>$32.00</Price>
-            <DaysChange>-1.75%</DaysChange>
+            <DaysChange>-1.72%</DaysChange>
             <warming_cooling>8.5</warming_cooling>
         </Stock>
         <Stock ticker="NVAX">
@@ -383,7 +383,7 @@
         </Stock>
         <Stock ticker="OXY">
             <Price>$50.11</Price>
-            <DaysChange>-4.72%</DaysChange>
+            <DaysChange>-4.7%</DaysChange>
             <warming_cooling>-8.5</warming_cooling>
         </Stock>
         <Stock ticker="VDE">
