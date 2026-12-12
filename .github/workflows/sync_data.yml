@@ -31,8 +31,12 @@ jobs:
       - name: Execute sync scripts
         run: |
           python sync_stocks.py
-          python sync_X_news.py
           python sync_digital_downloads.py
+
+      - name: Refresh news cache
+        id: news
+        continue-on-error: true
+        run: python sync_X_news.py
 
       - name: Commit and push if changed
         run: |
@@ -68,3 +72,7 @@ jobs:
             echo "Push failed after 3 attempts."
             exit 1
           fi
+
+      - name: Report news sync failure
+        if: steps.news.outcome == 'failure'
+        run: exit 1
