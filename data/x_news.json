@@ -1,10 +1,86 @@
 [
   {
-    "id": "sys-check",
-    "timestamp_z": "2026-12-12T02:54:53Z",
-    "source": "@SYSTEM",
-    "headline": "X Content Stream active. Waiting for new updates from handles...",
-    "alert_level": "LOW",
-    "primary_region": "Global"
+    "id": "50366b7f7c561a56dc84633cf2b7c5efc8ef6c0401796fcd8a90e6302f7570ed",
+    "timestamp_z": "2026-12-11T22:08:16Z",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC WORLD",
+    "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires"
+  },
+  {
+    "id": "72478cf7fc76db5015f52e82b3b2af6ca0e04f6457d88be3347d628ed43d7f05",
+    "timestamp_z": "2026-12-11T22:21:56Z",
+    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC WORLD",
+    "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine"
+  },
+  {
+    "id": "965922785f88724e1a57ce68454ef56883a3002ac3b0e809e35fe149c5085d73",
+    "timestamp_z": "2026-12-12T01:25:30Z",
+    "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC WORLD",
+    "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+  },
+  {
+    "id": "ca87558896d427adb8536ce8159f33d8631aac6cea5b156416cdf8838f7e82d1",
+    "timestamp_z": "2026-12-12T02:16:56Z",
+    "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC WORLD",
+    "headline": "Senate passes funding bill to avert US government shutdown"
+  },
+  {
+    "id": "e59bede90fe8c00e9c5e4e82f3eb4755876d4df45561a9431a58a2e3beb0248a",
+    "timestamp_z": "2026-12-11T20:56:01Z",
+    "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC WORLD",
+    "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach"
+  },
+  {
+    "id": "e4edda7d7da64b3271d5fe2becf942b9d81f9495ad92563ebe8edf98d7d3b7b8",
+    "timestamp_z": "2026-12-11T19:28:24Z",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVFZMWdKNDVXSDRjMmxrV1U3RFJRcUh4Q3dnVk1EeHJuaXhRLUg5NXpDQnBCdEF5UllnQUZzYV9DdklCRF9nNUZ0d25JbEpDczlnZ3BnUXRLOWJmQ3dCM19ud21pODZRVW9QSlNVTzI0RUdZT1hhekxtOXk5VkNCUWMyRlZ4TWl1d2ZjRXJoclFSRHA3bEE?oc=5",
+    "source": "GOOGLE NEWS",
+    "headline": "Vladimir Putin’s conflict moves to Kyiv’s streets - The Economist"
+  },
+  {
+    "id": "68fe721fcef18dbbe3d609ab7ca0a17f77ac574454fd4c0fe99849e022704a5a",
+    "timestamp_z": "2026-12-11T05:30:11Z",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnBaeFZtSmh4RnBybUFLbHZrM1hNU3pwOWlYZUF0V09uX0l5X3RpNGNCV1FtcVd3dlFvRzFmQ0lncEFWSG51Yk8zWUMtZkdEQVRrR2R6a2owUEhzVEVxWVB3b1E5WFRlTGV4NFFfNHA0UF9UWDh0V0RadlFZTnktUUg0VHgxX1RuLTgxRGduemZ4RUUzb01hR2MtaDJySUJSZy16bHB3MFJ6c2o3emhVanlfV180QQ?oc=5",
+    "source": "GOOGLE NEWS",
+    "headline": "Rare earth mining and conflict undermine red panda conservation in Myanmar - Mongabay"
+  },
+  {
+    "id": "1051432d0e3e5c2bbecf896bedafb6741a78e2fa36d2ef19f2c13ac3de38d3f4",
+    "timestamp_z": "2026-12-11T22:40:28Z",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmhlZjJDaktsci0zazZpQUJlSjV3U2hzU2F4YXVwekFiR3UwYWg1UEJBOHg0S1NFOGRtTkhycndNSTVmYkx5YzZOcjJqV3RSV3J4RU4ycEFRLWVvOGZ3MFZIUkY2Z0RSa0FiS3p0aVBicC1mOTNxckZRWkJPYi1UUjNINkkzTXEwTVd1VHljMkNIb2pjb1FkTENtM2lXdw?oc=5",
+    "source": "GOOGLE NEWS",
+    "headline": "Escalating conflict between the Houthis and Saudi Arabia - The World from PRX"
+  },
+  {
+    "id": "a5ba807d25117cb8491b1788d571b21f259c7a26e885de90b30cf4d68c9c01fa",
+    "timestamp_z": "2026-12-11T20:42:00Z",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzZfa1ItOFRsM1A5a0Vfbkw2cjQ4Q2RIYkc4M2J0REFwR3VvOEhNdWVqSHNtalVVcWVodjh3ZVlPUWNmY18wR3JZdXppV3EweVhlQWVySGNUZ3NzRkxLNDhfQ3MtOTA3dVp1SV9zRnJnNDY1VlY0M1p6elFRYTNGZmUyTlkxV2pzNzB5c09oeFdkdjlmeFVpcnloMmI2WFg5NUY4TjZHMENjRExMR1l6a0pQc2tXcmpRc3J3?oc=5",
+    "source": "GOOGLE NEWS",
+    "headline": "Crude Oil Closes Lower as Rig Count Trends Above Average - WSJ"
+  },
+  {
+    "id": "3db8da205e73f0f4471f9e827f6cb3cb0480a8f83ad4feea91be19abd884c10d",
+    "timestamp_z": "2026-12-11T11:16:31Z",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT3FFX3JqRlNsRXRmcFptRTVBZnBpVE1pTXZSeVFyRGRPMnFUX09WZ25Wc05kajQtcERxeGJKaS1raWFiYVR1SVJlYktHbVZGcjU4cUpaOWxtQjYwU3h0M1FRcDgxaW5kclVoOENBQl9RQXVaTWJCLWZDV0hZaTMwcmRNdDlDNkhyNFUxc3FGbVFaMGZuVEFNMmp6Z3pON2xBV1J0NVRRSlIxUlFVeXN3b3JvakZDQQ?oc=5",
+    "source": "GOOGLE NEWS",
+    "headline": "Commentary: UK tech policy conflict is really about faculty involvement. Or lack thereof. - Kentucky Lantern"
+  },
+  {
+    "id": "460980054b6f8762ebab80bb11063b19906358927a5d3cd8a0322f9472586d9c",
+    "timestamp_z": "2026-12-12T02:12:19Z",
+    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+    "source": "USGS",
+    "headline": "M 5.2 - 8 km NNW of Minto, Alaska"
+  },
+  {
+    "id": "8bd524524c6357e328eb3b6471ac603d4ecb9e274741076a44471b2dc592d01c",
+    "timestamp_z": "2026-12-10T02:35:27Z",
+    "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944",
+    "source": "USGS",
+    "headline": "M 3.7 - 9 km WSW of Hermosa Beach, CA"
   }
 ]
