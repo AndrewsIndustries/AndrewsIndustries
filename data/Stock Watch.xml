@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2026-12-13T04:17:31</Generated>
+        <Generated>2026-12-13T19:25:55</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -264,7 +264,7 @@
         <Stock ticker="BDN">
             <Price>$2.94</Price>
             <DaysChange>-0.34%</DaysChange>
-            <warming_cooling>1.5</warming_cooling>
+            <warming_cooling>5.5</warming_cooling>
         </Stock>
         <Stock ticker="BLK">
             <Price>$1,087.12</Price>
@@ -339,7 +339,7 @@
         <Stock ticker="LMT">
             <Price>$610.34</Price>
             <DaysChange>-1.32%</DaysChange>
-            <warming_cooling>3.5</warming_cooling>
+            <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="WFC">
             <Price>$75.61</Price>
@@ -374,7 +374,7 @@
         <Stock ticker="FNARX">
             <Price>$64.47</Price>
             <DaysChange>-3.3%</DaysChange>
-            <warming_cooling>-3.5</warming_cooling>
+            <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="SMCI">
             <Price>$21.58</Price>
@@ -389,7 +389,7 @@
         <Stock ticker="VDE">
             <Price>$162.67</Price>
             <DaysChange>-4.92%</DaysChange>
-            <warming_cooling>-8.5</warming_cooling>
+            <warming_cooling>-5.5</warming_cooling>
         </Stock>
         <Stock ticker="XOM">
             <Price>$152.54</Price>
