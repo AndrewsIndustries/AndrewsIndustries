@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2026-12-18T23:44:05</Generated>
+        <Generated>2026-12-19T02:44:24</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -58,7 +58,7 @@
         </Stock>
         <Stock ticker="LMT">
             <Price>$601.16</Price>
-            <DaysChange>3.12%</DaysChange>
+            <DaysChange>3.18%</DaysChange>
             <warming_cooling>-5.5</warming_cooling>
         </Stock>
         <Stock ticker="TXN">
@@ -103,7 +103,7 @@
         </Stock>
         <Stock ticker="RTX">
             <Price>$201.70</Price>
-            <DaysChange>2.6%</DaysChange>
+            <DaysChange>2.57%</DaysChange>
             <warming_cooling>3.5</warming_cooling>
         </Stock>
         <Stock ticker="NOC">
@@ -221,30 +221,30 @@
             <DaysChange>1.4%</DaysChange>
             <warming_cooling>-1.5</warming_cooling>
         </Stock>
-        <Stock ticker="SHEL">
-            <Price>$93.62</Price>
-            <DaysChange>1.39%</DaysChange>
-            <warming_cooling>-0.5</warming_cooling>
-        </Stock>
         <Stock ticker="PG">
             <Price>$174.28</Price>
             <DaysChange>1.39%</DaysChange>
             <warming_cooling>8.5</warming_cooling>
+        </Stock>
+        <Stock ticker="SHEL">
+            <Price>$93.62</Price>
+            <DaysChange>1.39%</DaysChange>
+            <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="WMT">
             <Price>$121.78</Price>
             <DaysChange>1.38%</DaysChange>
             <warming_cooling>-1.5</warming_cooling>
         </Stock>
-        <Stock ticker="HMC">
-            <Price>$33.47</Price>
-            <DaysChange>1.36%</DaysChange>
-            <warming_cooling>-5.5</warming_cooling>
-        </Stock>
         <Stock ticker="DD">
             <Price>$154.17</Price>
-            <DaysChange>1.35%</DaysChange>
+            <DaysChange>1.36%</DaysChange>
             <warming_cooling>-1.5</warming_cooling>
+        </Stock>
+        <Stock ticker="HMC">
+            <Price>$33.47</Price>
+            <DaysChange>1.3%</DaysChange>
+            <warming_cooling>-5.5</warming_cooling>
         </Stock>
         <Stock ticker="ADBE">
             <Price>$205.09</Price>
@@ -276,11 +276,6 @@
             <DaysChange>1.12%</DaysChange>
             <warming_cooling>4.5</warming_cooling>
         </Stock>
-        <Stock ticker="V">
-            <Price>$428.21</Price>
-            <DaysChange>1.08%</DaysChange>
-            <warming_cooling>-1.5</warming_cooling>
-        </Stock>
         <Stock ticker="GS">
             <Price>$822.92</Price>
             <DaysChange>1.05%</DaysChange>
@@ -294,6 +289,11 @@
         <Stock ticker="MCD">
             <Price>$282.60</Price>
             <DaysChange>1.04%</DaysChange>
+            <warming_cooling>-1.5</warming_cooling>
+        </Stock>
+        <Stock ticker="V">
+            <Price>$428.21</Price>
+            <DaysChange>1.01%</DaysChange>
             <warming_cooling>-1.5</warming_cooling>
         </Stock>
         <Stock ticker="JEPQ">
