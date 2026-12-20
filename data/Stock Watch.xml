@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2026-12-20T05:42:40</Generated>
+        <Generated>2026-12-20T11:14:30</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -104,7 +104,7 @@
         <Stock ticker="RTX">
             <Price>$201.70</Price>
             <DaysChange>2.57%</DaysChange>
-            <warming_cooling>3.5</warming_cooling>
+            <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="NOC">
             <Price>$560.67</Price>
@@ -124,7 +124,7 @@
         <Stock ticker="VDE">
             <Price>$165.38</Price>
             <DaysChange>2.39%</DaysChange>
-            <warming_cooling>-0.5</warming_cooling>
+            <warming_cooling>-3.5</warming_cooling>
         </Stock>
         <Stock ticker="LHX">
             <Price>$264.01</Price>
@@ -144,12 +144,12 @@
         <Stock ticker="PEP">
             <Price>$139.37</Price>
             <DaysChange>2.13%</DaysChange>
-            <warming_cooling>0.5</warming_cooling>
+            <warming_cooling>-3.5</warming_cooling>
         </Stock>
         <Stock ticker="SBLK">
             <Price>$27.79</Price>
             <DaysChange>2.13%</DaysChange>
-            <warming_cooling>-0.5</warming_cooling>
+            <warming_cooling>3.5</warming_cooling>
         </Stock>
         <Stock ticker="COST">
             <Price>$1,041.02</Price>
@@ -219,7 +219,7 @@
         <Stock ticker="MA">
             <Price>$654.80</Price>
             <DaysChange>1.4%</DaysChange>
-            <warming_cooling>-1.5</warming_cooling>
+            <warming_cooling>-5.5</warming_cooling>
         </Stock>
         <Stock ticker="PG">
             <Price>$174.28</Price>
@@ -314,7 +314,7 @@
         <Stock ticker="GME">
             <Price>$21.43</Price>
             <DaysChange>0.85%</DaysChange>
-            <warming_cooling>-0.5</warming_cooling>
+            <warming_cooling>-3.5</warming_cooling>
         </Stock>
         <Stock ticker="KWR">
             <Price>$141.14</Price>
@@ -324,12 +324,12 @@
         <Stock ticker="HD">
             <Price>$332.20</Price>
             <DaysChange>0.65%</DaysChange>
-            <warming_cooling>-1.5</warming_cooling>
+            <warming_cooling>-5.5</warming_cooling>
         </Stock>
         <Stock ticker="KO">
             <Price>$93.38</Price>
             <DaysChange>0.64%</DaysChange>
-            <warming_cooling>-5.5</warming_cooling>
+            <warming_cooling>-7.0</warming_cooling>
         </Stock>
         <Stock ticker="ZIM">
             <Price>$32.84</Price>
@@ -354,7 +354,7 @@
         <Stock ticker="ORCL">
             <Price>$120.46</Price>
             <DaysChange>0.37%</DaysChange>
-            <warming_cooling>1.5</warming_cooling>
+            <warming_cooling>5.5</warming_cooling>
         </Stock>
         <Stock ticker="INTC">
             <Price>$58.80</Price>
@@ -374,7 +374,7 @@
         <Stock ticker="TWO">
             <Price>$0.25</Price>
             <DaysChange>0.0%</DaysChange>
-            <warming_cooling>-8.5</warming_cooling>
+            <warming_cooling>-7.0</warming_cooling>
         </Stock>
         <Stock ticker="BDN">
             <Price>$2.96</Price>
@@ -389,7 +389,7 @@
         <Stock ticker="AFRM">
             <Price>$68.31</Price>
             <DaysChange>-0.28%</DaysChange>
-            <warming_cooling>1.5</warming_cooling>
+            <warming_cooling>4.5</warming_cooling>
         </Stock>
         <Stock ticker="SNAP">
             <Price>$5.56</Price>
@@ -404,7 +404,7 @@
         <Stock ticker="MRVL">
             <Price>$175.20</Price>
             <DaysChange>-0.84%</DaysChange>
-            <warming_cooling>1.5</warming_cooling>
+            <warming_cooling>5.5</warming_cooling>
         </Stock>
         <Stock ticker="PFE">
             <Price>$25.79</Price>
