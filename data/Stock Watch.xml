@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2026-12-21T02:43:19</Generated>
+        <Generated>2026-12-21T09:46:42</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -45,11 +45,6 @@
             <Price>$23.33</Price>
             <DaysChange>3.96%</DaysChange>
             <warming_cooling>7.0</warming_cooling>
-        </Stock>
-        <Stock ticker="BRKA">
-            <Price>$811,000.00</Price>
-            <DaysChange>3.38%</DaysChange>
-            <warming_cooling>8.5</warming_cooling>
         </Stock>
         <Stock ticker="VZ">
             <Price>$50.11</Price>
@@ -319,7 +314,7 @@
         <Stock ticker="KWR">
             <Price>$141.14</Price>
             <DaysChange>0.73%</DaysChange>
-            <warming_cooling>-3.5</warming_cooling>
+            <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="HD">
             <Price>$332.20</Price>
@@ -329,7 +324,7 @@
         <Stock ticker="KO">
             <Price>$93.38</Price>
             <DaysChange>0.61%</DaysChange>
-            <warming_cooling>-7.0</warming_cooling>
+            <warming_cooling>-5.5</warming_cooling>
         </Stock>
         <Stock ticker="ZIM">
             <Price>$32.84</Price>
@@ -346,55 +341,60 @@
             <DaysChange>0.47%</DaysChange>
             <warming_cooling>-5.5</warming_cooling>
         </Stock>
+        <Stock ticker="GLAD">
+            <Price>$Loading...</Price>
+            <DaysChange>Loading...%</DaysChange>
+            <warming_cooling>nan</warming_cooling>
+        </Stock>
         <Stock ticker="INTC">
-            <Price>$58.80</Price>
-            <DaysChange>0.36%</DaysChange>
-            <warming_cooling>-3.5</warming_cooling>
+            <Price>$Loading...</Price>
+            <DaysChange>Loading...%</DaysChange>
+            <warming_cooling>nan</warming_cooling>
         </Stock>
         <Stock ticker="ORCL">
-            <Price>$120.46</Price>
-            <DaysChange>0.31%</DaysChange>
-            <warming_cooling>5.5</warming_cooling>
+            <Price>$Loading...</Price>
+            <DaysChange>Loading...%</DaysChange>
+            <warming_cooling>nan</warming_cooling>
         </Stock>
         <Stock ticker="MS">
-            <Price>$168.21</Price>
-            <DaysChange>0.26%</DaysChange>
-            <warming_cooling>-3.5</warming_cooling>
+            <Price>$Loading...</Price>
+            <DaysChange>Loading...%</DaysChange>
+            <warming_cooling>nan</warming_cooling>
         </Stock>
         <Stock ticker="GAIN">
-            <Price>$13.30</Price>
-            <DaysChange>0.0%</DaysChange>
-            <warming_cooling>-8.5</warming_cooling>
+            <Price>$Loading...</Price>
+            <DaysChange>Loading...%</DaysChange>
+            <warming_cooling>nan</warming_cooling>
         </Stock>
         <Stock ticker="TWO">
-            <Price>$0.25</Price>
-            <DaysChange>0.0%</DaysChange>
-            <warming_cooling>-7.0</warming_cooling>
+            <Price>$Loading...</Price>
+            <DaysChange>Loading...%</DaysChange>
+            <warming_cooling>nan</warming_cooling>
         </Stock>
         <Stock ticker="BDN">
-            <Price>$2.96</Price>
-            <DaysChange>-0.17%</DaysChange>
-            <warming_cooling>-1.0</warming_cooling>
+            <Price>$Loading...</Price>
+            <DaysChange>Loading...%</DaysChange>
+            <warming_cooling>nan</warming_cooling>
         </Stock>
         <Stock ticker="HWKN">
-            <Price>$143.14</Price>
-            <DaysChange>-0.17%</DaysChange>
-            <warming_cooling>-8.5</warming_cooling>
+            <Price>$Loading...</Price>
+            <DaysChange>Loading...%</DaysChange>
+            <warming_cooling>nan</warming_cooling>
         </Stock>
         <Stock ticker="AFRM">
-            <Price>$68.31</Price>
-            <DaysChange>-0.28%</DaysChange>
-            <warming_cooling>4.5</warming_cooling>
+            <Price>$Loading...</Price>
+            <DaysChange>Loading...%</DaysChange>
+            <warming_cooling>nan</warming_cooling>
+        </Stock>
+        <Stock ticker="BRKA">
+            <Price>$Loading...</Price>
+            <DaysChange>Loading...%</DaysChange>
+            <warming_cooling>nan</warming_cooling>
         </Stock>
         <Stock ticker="SNAP">
-            <Price>$5.56</Price>
-            <DaysChange>-0.45%</DaysChange>
-            <warming_cooling>5.5</warming_cooling>
-        </Stock>
-        <Stock ticker="GLAD">
-            <Price>$17.16</Price>
-            <DaysChange>-0.46%</DaysChange>
-            <warming_cooling>-8.5</warming_cooling>
+            <Price>$Loading...</Price>
+            <DaysChange>Loading...%</DaysChange>
+            <warming_cooling>nan</warming_cooling>
         </Stock>
         <Stock ticker="TSM">
             <Price>$355.06</Price>
