@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2026-12-25T01:10:18</Generated>
+        <Generated>2026-12-25T07:41:45</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -236,6 +236,11 @@
             <DaysChange>0.61%</DaysChange>
             <warming_cooling>-0.5</warming_cooling>
         </Stock>
+        <Stock ticker="FNARX">
+            <Price>$67.23</Price>
+            <DaysChange>0.61%</DaysChange>
+            <warming_cooling>-0.5</warming_cooling>
+        </Stock>
         <Stock ticker="DD">
             <Price>$151.87</Price>
             <DaysChange>0.6%</DaysChange>
@@ -280,11 +285,6 @@
             <Price>$819.19</Price>
             <DaysChange>0.44%</DaysChange>
             <warming_cooling>-3.5</warming_cooling>
-        </Stock>
-        <Stock ticker="FNARX">
-            <Price>$66.82</Price>
-            <DaysChange>0.38%</DaysChange>
-            <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="KWR">
             <Price>$141.26</Price>
