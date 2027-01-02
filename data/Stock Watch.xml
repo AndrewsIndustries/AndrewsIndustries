@@ -2,7 +2,7 @@
 <StockWatchReport>
     <Header>
         <Organization>Andrews Industries</Organization>
-        <Generated>2027-01-02T02:51:44</Generated>
+        <Generated>2027-01-02T10:02:08</Generated>
         <Count>83</Count>
     </Header>
     <MarketData>
@@ -49,7 +49,7 @@
         <Stock ticker="FNARX">
             <Price>$64.16</Price>
             <DaysChange>0.53%</DaysChange>
-            <warming_cooling>-0.5</warming_cooling>
+            <warming_cooling>4.5</warming_cooling>
         </Stock>
         <Stock ticker="OXY">
             <Price>$53.13</Price>
@@ -134,7 +134,7 @@
         <Stock ticker="WMT">
             <Price>$123.21</Price>
             <DaysChange>-0.07%</DaysChange>
-            <warming_cooling>-5.5</warming_cooling>
+            <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="SBLK">
             <Price>$29.46</Price>
@@ -254,7 +254,7 @@
         <Stock ticker="AAPL">
             <Price>$337.33</Price>
             <DaysChange>-0.78%</DaysChange>
-            <warming_cooling>-5.5</warming_cooling>
+            <warming_cooling>-0.5</warming_cooling>
         </Stock>
         <Stock ticker="GS">
             <Price>$797.02</Price>
@@ -294,7 +294,7 @@
         <Stock ticker="BA">
             <Price>$158.98</Price>
             <DaysChange>-0.99%</DaysChange>
-            <warming_cooling>-8.5</warming_cooling>
+            <warming_cooling>-3.5</warming_cooling>
         </Stock>
         <Stock ticker="DD">
             <Price>$150.28</Price>
@@ -319,7 +319,7 @@
         <Stock ticker="AFRM">
             <Price>$65.32</Price>
             <DaysChange>-1.15%</DaysChange>
-            <warming_cooling>-8.5</warming_cooling>
+            <warming_cooling>0.5</warming_cooling>
         </Stock>
         <Stock ticker="TXN">
             <Price>$283.62</Price>
@@ -394,7 +394,7 @@
         <Stock ticker="PH">
             <Price>$930.84</Price>
             <DaysChange>-2.13%</DaysChange>
-            <warming_cooling>-5.5</warming_cooling>
+            <warming_cooling>-8.5</warming_cooling>
         </Stock>
         <Stock ticker="CSCO">
             <Price>$134.31</Price>
@@ -419,7 +419,7 @@
         <Stock ticker="SNAP">
             <Price>$5.66</Price>
             <DaysChange>-3.99%</DaysChange>
-            <warming_cooling>3.0</warming_cooling>
+            <warming_cooling>6.0</warming_cooling>
         </Stock>
     </MarketData>
 </StockWatchReport>
